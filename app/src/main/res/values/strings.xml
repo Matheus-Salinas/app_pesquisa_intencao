@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">EleicaoDispositivoMovel</string>
+
+    <string name="btn_entrar">ENTRAR</string>
+    <string name="btn_finalizar">FINALIZAR</string>
+    <string name="btn_confirmar">Confirmar</string>
+    <string name="btn_limpar">Limpar Dados</string>
+    <string name="btn_nova_entrevista">Nova Entrevista</string>
+    <string name="btn_avancar_finalizacao">Avançar para Finalização</string>
+
+    <string name="titulo_pesquisa_eleitoral">PESQUISA ELEITORAL</string>
+    <string name="subtitulo_eleicoes">Eleições — 2026</string>
+    <string name="desc_foto_sist">Foto do Sistema</string>
+    <string name="desc_foto_candidato">Foto do candidato</string>
+    <string name="label_usuario">Usuário</string>
+    <string name="label_senha">Senha</string>
+    <string name="label_acessos_disponiveis">Acessos disponíveis:</string>
+    <string name="dica_login_admin">Administrador:  admin / admin</string>
+    <string name="dica_login_entrevistador">Entrevistador:  entrevistador / entrevistador</string>
+
+    <string name="titulo_dados_entrevistado">Dados do Entrevistado</string>
+    <string name="label_nome">Nome</string>
+    <string name="hint_nome">Digite o nome</string>
+    <string name="label_celular">Celular</string>
+    <string name="hint_celular">Digite o celular</string>
+    <string name="aviso_sistema">Data, hora e localização serão salvos automaticamente pelo sistema.</string>
+
+    <string name="titulo_pesquisa_intencao">Pesquisa de Intenção</string>
+    <string name="pesquisa_espontanea">Pesquisa Espontânea</string>
+    <string name="pesquisa_estimulada">Pesquisa Estimulada</string>
+    <string name="opcao_pesquisa_espontanea">Pesquisa Espontânea</string>
+    <string name="opcao_pesquisa_estimulada">Pesquisa Estimulada</string>
+    <string name="pesquisa_espontanea_concluida">Pesquisa Espontânea (Concluída)</string>
+    <string name="pesquisa_estimulada_concluida">Pesquisa Estimulada (Concluída)</string>
+    <string name="pesquisa_estimulada_bloqueada">Pesquisa Estimulada (Bloqueada)</string>
+
+    <string name="titulo_pesquisa_espontanea">Pesquisa Espontânea</string>
+    <string name="pergunta_presidente_espontanea">Em quem você votaria para presidente se a eleição fosse hoje?</string>
+    <string name="hint_nome_candidato">Digite o nome do candidato</string>
+
+    <string name="titulo_problemas_cidade">Problemas da Cidade</string>
+    <string name="instrucao_selecione_3_problemas">Selecione ou digite EXATAMENTE 3 problemas principais:</string>
+    <string name="opcao_saude">Saúde</string>
+    <string name="opcao_educacao">Educação</string>
+    <string name="opcao_seguranca">Segurança / Violência</string>
+    <string name="opcao_transporte">Transporte</string>
+    <string name="opcao_desemprego">Desemprego</string>
+    <string name="opcao_moradia">Moradia</string>
+    <string name="opcao_meio_ambiente">Meio Ambiente</string>
+    <string name="opcao_corrupcao">Corrupção</string>
+    <string name="opcao_saneamento">Saneamento Básico</string>
+    <string name="opcao_infraestrutura">Infraestrutura</string>
+    <string name="opcao_outro_digite">Outro (Digite aqui)</string>
+
+    <string name="titulo_resultados_oficiais">Resultados Oficiais</string>
+    <string name="label_resultado">Resultado</string>
+    <string name="label_graficos">Gráficos</string>
+    <string name="label_intencao_votos">Intenção de Votos</string>
+    <string name="label_principais_problemas">Principais Problemas</string>
+
+    <string name="titulo_lista_eleitores">Lista de Eleitores</string>
+    <string name="label_eleitores">Eleitores</string>
+    <string name="total_entrevistados">Total de entrevistados: 0</string>
+    <string name="quantidade_entrevistados">Quant. de pessoas Entrevistadas: %1$d</string>
+
+</resources>

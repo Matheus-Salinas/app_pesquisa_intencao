@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#F0F8FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_problemas_cidade"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/instrucao_selecione_3_problemas"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <CheckBox android:id="@+id/cbSaude" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_saude" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbEducacao" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_educacao" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbSeguranca" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_seguranca" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbTransporte" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_transporte" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbEmprego" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_desemprego" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbMoradia" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_moradia" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbCorrupcao" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_corrupcao" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbMeioAmbiente" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_meio_ambiente" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbSaneamento" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_saneamento" app:buttonTint="#0056B3" />
+        <CheckBox android:id="@+id/cbInfraestrutura" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/opcao_infraestrutura" app:buttonTint="#0056B3" />
+
+        <EditText
+            android:id="@+id/editOutroProblema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/opcao_outro_digite"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#0056B3"
+            android:inputType="textCapSentences" />
+
+        <Button
+            android:id="@+id/btnConfirmarProblemas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_confirmar"
+            android:backgroundTint="#0056B3"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="0dp" />
+
+    </LinearLayout>
+</ScrollView>
